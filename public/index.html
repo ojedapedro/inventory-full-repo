@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Control de Inventario - Auditor</title>
+  <link href="styles.css" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/quagga/0.12.1/quagga.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <img src="https://i.ibb.co/TM2v02nJ/descarga.png" alt="logo" class="logo" />
+    <h1>Panel de Inventario - Auditor</h1>
+    <div id="user-info"></div>
+  </header>
+
+  <main class="container">
+    <section class="card auth" id="auth-section">
+      <h2>Acceso</h2>
+      <input id="email" placeholder="Email" />
+      <input id="password" type="password" placeholder="Contraseña" />
+      <button id="loginBtn">Iniciar sesión</button>
+      <div style="margin-top:8px">
+        <button id="registerBtn" class="link">Registrar nuevo usuario</button>
+      </div>
+    </section>
+
+    <section class="card" id="create-section" style="display:none">
+      <h2>Nuevo Inventario</h2>
+      <label>Fecha <input id="inv-date" type="date" /></label>
+      <label>Tienda <input id="inv-store" placeholder="Nombre de la tienda" /></label>
+      <label>Responsable <input id="inv-resp" placeholder="Nombre del responsable" /></label>
+      <label>Observaciones <textarea id="inv-obs" rows="2" placeholder="Observaciones..."></textarea></label>
+      <button id="createInvBtn">Crear inventario</button>
+    </section>
+
+    <section class="card" id="upload-section" style="display:none">
+      <h2>Cargar inventario teórico (Excel)</h2>
+      <input type="file" id="fileInput" accept=".xlsx,.xls" />
+      <button id="uploadBtn">Subir</button>
+    </section>
+
+    <section class="card" id="scan-section" style="display:none">
+      <h2>Escaneo físico</h2>
+      <div class="scan-controls">
+        <input id="scanInput" placeholder="Escanee aquí (o use cámara)" />
+        <button id="scanAddBtn">Agregar</button>
+        <button id="startCamBtn">Usar cámara</button>
+        <button id="stopCamBtn" style="display:none">Detener cámara</button>
+      </div>
+
+      <div class="scanner-preview" id="scanner-preview"></div>
+
+      <h3>Últimos escaneos (hasta 1000)</h3>
+      <div id="scanned-list"></div>
+    </section>
+
+    <section class="card" id="actions-section" style="display:none">
+      <h2>Acciones</h2>
+      <button id="downloadReportBtn">Generar informe PDF</button>
+      <button id="historyBtn">Ver historial (últimos 5)</button>
+    </section>
+
+    <section class="card" id="history-section" style="display:none">
+      <h2>Historial - últimos 5 inventarios</h2>
+      <div id="history-list"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">© Auditor - Control de Inventario</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

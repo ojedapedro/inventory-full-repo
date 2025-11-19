@@ -1,0 +1,19 @@
+:root{
+  --bg:#f4f6f8;
+  --card:#ffffff;
+  --accent:#0f62fe;
+  --muted:#6b7280;
+}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--bg); margin:0}
+.topbar{background:#fff;display:flex;align-items:center;gap:12px;padding:12px 24px;box-shadow:0 2px 6px rgba(16,24,40,0.06)}
+.topbar h1{font-size:18px;margin:0;color:#0b1726}
+.logo{height:48px;width:auto}
+.container{max-width:1100px;margin:24px auto;padding:0 16px}
+.card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(16,24,40,0.06);margin-bottom:18px}
+.auth input, input, textarea{display:block;padding:10px;border-radius:8px;border:1px solid #e6e9ef;margin:8px 0;width:100%}
+button{background:var(--accent);color:#fff;border:none;padding:10px 14px;border-radius:8px;cursor:pointer}
+button.link{background:transparent;color:var(--accent);padding:6px}
+.scanner-preview{height:260px;background:#00000015;border-radius:8px;display:flex;align-items:center;justify-content:center;margin:8px 0}
+#scanned-list table{width:100%;border-collapse:collapse}
+#scanned-list th,#scanned-list td{border-bottom:1px solid #eef2f6;padding:8px;text-align:left}
+.footer{padding:12px;text-align:center;color:var(--muted)}
